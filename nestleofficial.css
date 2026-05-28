@@ -1,0 +1,404 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f6f1eb;
+    color:#222;
+    overflow-x:hidden;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:white;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:35px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    position:relative;
+    transition:.3s;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#ffd369;
+    left:0;
+    bottom:-6px;
+    transition:.4s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+
+/* HERO */
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.45),
+    rgba(0,0,0,.55)
+    ),
+
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero-content{
+    color:white;
+    z-index:2;
+    animation:fadeUp 1.5s;
+}
+
+.brand{
+    font-family:'Playfair Display',serif;
+    font-size:70px;
+    letter-spacing:3px;
+}
+
+.quote{
+    font-family:'Dancing Script',cursive;
+    font-size:85px;
+    color:#ffe8a3;
+    margin:15px 0;
+    text-shadow:0 4px 20px rgba(255,216,130,.4);
+}
+
+.hero p{
+    font-size:20px;
+    max-width:650px;
+    margin:auto;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+.hero button{
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    font-size:17px;
+    cursor:pointer;
+
+    background:linear-gradient(
+    45deg,
+    #ffb347,
+    #ffcc33
+    );
+
+    color:#222;
+    font-weight:600;
+
+    transition:.4s;
+}
+
+.hero button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 30px rgba(255,204,51,.45);
+}
+
+
+/* ABOUT */
+
+.about{
+    padding:100px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-text{
+    flex:1;
+}
+
+.about-text h2{
+    font-size:50px;
+    margin-bottom:25px;
+    color:#5a3e2b;
+    font-family:'Playfair Display',serif;
+}
+
+.about-text p{
+    line-height:1.9;
+    color:#555;
+}
+
+.about-cards{
+    flex:1;
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.glass-card{
+    background:rgba(255,255,255,.4);
+    backdrop-filter:blur(18px);
+    border-radius:25px;
+    padding:30px;
+    flex:1;
+    min-width:220px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.glass-card:hover{
+    transform:translateY(-10px);
+}
+
+
+/* PRODUCTS */
+
+.products{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.products h2{
+    font-size:50px;
+    margin-bottom:50px;
+    color:#5a3e2b;
+    font-family:'Playfair Display',serif;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(260px,1fr));
+    gap:35px;
+}
+
+.product-card{
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.5s;
+}
+
+.product-card:hover{
+    transform:translateY(-12px);
+}
+
+.product-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.product-card:hover img{
+    transform:scale(1.08);
+}
+
+.product-card h3{
+    padding:25px;
+    font-size:24px;
+}
+
+
+/* SUSTAINABILITY */
+
+.sustainability{
+    padding:100px 10%;
+    background:#edf7f0;
+    text-align:center;
+}
+
+.sustainability h2{
+    font-size:50px;
+    margin-bottom:50px;
+    color:#2f7d4a;
+    font-family:'Playfair Display',serif;
+}
+
+.s-grid{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.s-card{
+    width:260px;
+    padding:35px;
+    border-radius:25px;
+    background:white;
+    font-size:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.s-card:hover{
+    transform:translateY(-10px);
+}
+
+
+/* CONTACT */
+
+.contact{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:50px;
+    margin-bottom:40px;
+    color:#5a3e2b;
+    font-family:'Playfair Display',serif;
+}
+
+form{
+    max-width:700px;
+    margin:auto;
+
+    background:rgba(255,255,255,.45);
+    backdrop-filter:blur(18px);
+
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:18px;
+    border:none;
+    outline:none;
+    margin-bottom:18px;
+    border-radius:18px;
+    background:#f7f7f7;
+}
+
+form textarea{
+    height:140px;
+}
+
+form button{
+    background:#5a3e2b;
+    color:white;
+    padding:15px 35px;
+    border:none;
+    border-radius:35px;
+    cursor:pointer;
+    transition:.4s;
+}
+
+form button:hover{
+    background:#3e2a1f;
+}
+
+
+/* FOOTER */
+
+footer{
+    background:#1f1f1f;
+    color:white;
+    text-align:center;
+    padding:45px;
+}
+
+footer h3{
+    font-family:'Dancing Script',cursive;
+    font-size:42px;
+    color:#ffd369;
+    margin-bottom:10px;
+}
+
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+    }
+
+    .nav-links{
+        margin-top:15px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .quote{
+        font-size:55px;
+    }
+
+    .brand{
+        font-size:45px;
+    }
+
+    .about{
+        text-align:center;
+    }
+}
